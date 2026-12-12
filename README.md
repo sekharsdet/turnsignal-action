@@ -6,7 +6,7 @@ It never changes your exit code. If TurnSignal is unreachable, your build is una
 
 It can also review the **test changes in a pull request** without any account: it flags weakened assertions, changed expected values, disabled tests and added waits (often an AI "fix"), and says who or which coding agent made them. See [Review test changes](#review-test-changes-no-token).
 
-Free during the public beta ([pricing](https://turnsignal.ai/pricing?ref=marketplace), [security](https://turnsignal.ai/security?ref=marketplace), [terms](https://turnsignal.ai/terms), [privacy](https://turnsignal.ai/privacy)). No repository access needed.
+Free to use, no credit card ([pricing](https://turnsignal.ai/pricing?ref=marketplace), [security](https://turnsignal.ai/security?ref=marketplace), [terms](https://turnsignal.ai/terms), [privacy](https://turnsignal.ai/privacy)). No repository access needed.
 
 ## Setup
 
